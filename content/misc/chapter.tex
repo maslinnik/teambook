@@ -1,5 +1,13 @@
 \chapter{Miscellaneous}
 
+\section{Beta and Gamma Functions}
+	$\Gamma(a) = \int_0^\infty t^{a - 1} e^{-t} d t$; $\Gamma(1) = 1$; $\Gamma(\frac{1}{2}) = \sqrt{\pi}$; $a \Gamma(a + 1) = \Gamma(a)$; $\Gamma(n + 1) = n!$
+
+	$B(a, b) = \int_0^1 t^{a - 1} (1 - t)^{b-1} d t = \frac{\Gamma(a) \Gamma(b)}{\Gamma(a + b)}$
+	
+	Volume of $n$-dimensional ball: $V_n(R) = \frac{2\pi R^2}{n} V_{n-2}(R) = \frac{\pi^{n/2}}{\Gamma(\frac{n}{2} + 1)} R^n$
+	
+	 
 \section{Nesterov's gradient descent}
 	$x^{k + 1} = x^k + \tau(x^k - x^{k - 1}) - \gamma_k \nabla f(x^k + \tau(x^k - x^{k - 1}))$
 
